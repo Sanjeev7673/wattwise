@@ -1,0 +1,6 @@
+{
+  "name": "WattWise AI",
+  "description": "AI-powered home energy usage analyzer providing smart insights and cost estimations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
